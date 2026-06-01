@@ -1,4 +1,4 @@
-# Agentic AI Workflow Platform
+# AgentOps: Distributed AI Workflow Orchestration Platform
 
 ## Overview
 
