@@ -20,7 +20,7 @@ A multi-agent AI workflow platform built using FastAPI, MCP, and LangGraph.
 - MCP
 - Docker
 
-## My Contributions
+## My Contribution:
 
 - Configured and deployed the platform
 - Implemented agent workflows
